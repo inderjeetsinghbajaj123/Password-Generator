@@ -5,15 +5,13 @@
 }
 body{
   background-color: antiquewhite;
-  min-height: 100vh;      
+  min-height: 100vh;
   width: 100%;
   display: flex;
   flex-direction: column;
-  align-items: center;     
-  justify-content: flex-start;
+  align-items: center;
   padding-top: 20px;
 }
-
 .box input{
   flex-basis: 70%;
 }

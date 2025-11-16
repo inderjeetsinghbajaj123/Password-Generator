@@ -45,7 +45,7 @@ function App() {
         CREATE PASSWORD IN SECONDS WITH REACT
       </div>
 
-      <div className="container h-[400px] w-[400px] bg-amber-200 p-5 text-center ">
+      <div className="container w-[400px] bg-amber-200 p-5 text-center">
         <h1 className=' h1 text-3xl font-bold '>Password Generator</h1>
 
         <div className="box flex justify-center">
